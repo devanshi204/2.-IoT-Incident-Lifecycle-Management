@@ -45,5 +45,4 @@ The project uses a simulated Excel dataset containing IoT device event records. 
 ## Project Scope
 This is a prototype demonstrating how RPA can automate repetitive post-event incident documentation and reporting. It does not replace real-time IoT sensing, event generation, or device-level alert mechanisms.
 
-## Author
-B.E. Electronics and Communication Engineering Student
+
