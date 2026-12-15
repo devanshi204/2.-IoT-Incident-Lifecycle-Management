@@ -41,7 +41,7 @@ The automation generates two Excel worksheets:
 ## Project Screenshots
 
 ### 1. UiPath Workflow
-<img width="960" height="509" alt="image" src="https://github.com/user-attachments/assets/d842b413-b5a9-4d2e-8c65-bad41c1510f0" />
+<img width="960" height="509" alt="image" src="https://github.com/user-attachments/assets/d6ce2a94-29bb-4302-9c97-6325ed0febef" />
 
 ### 2. Execution Logs
 <img width="960" height="509" alt="image" src="https://github.com/user-attachments/assets/7f25a207-0b54-4caf-a48a-2f9bcb813787" />
